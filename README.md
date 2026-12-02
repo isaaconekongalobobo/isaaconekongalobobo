@@ -4,8 +4,8 @@
 <p align="center">Software Engineering · Artificial Intelligence · Entrepreneurship</p>
 <p align="center">
   <!-- Replace the two placeholder URLs before publishing. -->
-  <a href="https://www.linkedin.com/"><img src="assets/linkedin.svg" alt="LinkedIn"/></a>&nbsp;
-  <a href="https://github.com/isaaconekongalobobo"><img src="assets/portfolio.svg" alt="Portfolio"/></a>&nbsp;
+  <a href="www.linkedin.com/in/isaac-onek-825b23262"><img src="assets/linkedin.svg" alt="LinkedIn"/></a>&nbsp;
+  <a href="https://onek.nayaki.app"><img src="assets/portfolio.svg" alt="Portfolio"/></a>&nbsp;
   <a href="https://nayaki.app"><img src="assets/nayaki.svg" alt="Nayaki"/></a>
 </p>
 
